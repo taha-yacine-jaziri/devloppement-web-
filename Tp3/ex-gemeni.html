@@ -1,0 +1,47 @@
+<!--
+Écris le code HTML complet d'une page web nommée inscription.html qui permet d'afficher le formulaire suivant :
+Un champ de texte pour le nom de l'utilisateur, précédé du label "Nom :"
+. Ce champ doit avoir un nom technique (name) égal à nom et une taille maximale (maxlength) de 20 caractères.
+Des boutons radio pour choisir la tranche d'âge parmi trois choix :
+Moins de 18 ans (value="mineur")
+Entre 18 et 30 ans (value="jeune")
+Plus de 30 ans (value="adulte")
+(Attention à bien leur donner le même name pour qu'on ne puisse en cocher qu'un seul !)
+Une liste déroulante (<select>) pour choisir le sport préféré avec les options suivantes :
+Football (value="foot")
+Basketball (value="basket")
+Tennis (value="tennis")
+Deux boutons de formulaire :
+Un bouton de validation avec le texte "Envoyer".
+Un bouton de réinitialisation avec le texte "Effacer" -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title>inscription.html</title>
+</head>
+<body>
+    <form>
+<label>Nom</label>
+<input type ="text"name="nom d'utilisateur" maxlength="20">
+<p>
+<input type="radio"name="age"value="moin 18">mineur
+<input type="radio"name="age"value="entre 18 et 30">jeune
+<input type="radio"name="age"value="plis de 30">adulte
+</p>
+<label>Sport préféré : </label>
+<select name="sport preferé">
+<option value="Football">foot</option>
+<option value="basketball">basket</option>
+<option value="tennis">tennis</option>
+</select>
+ 
+<button type="submit"name="valider">valider vos reponses</button>
+<button type="reset"name="try again">reinitialiser</button>
+    
+</form>
+</body>
+</html>
+
+
