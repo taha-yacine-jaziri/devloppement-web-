@@ -1,0 +1,12 @@
+#promo{
+    background-color:yellow;
+}
+.important{
+    color: red;
+}
+.note{
+    font-style: italic;
+}
+h3.note {
+    font-style: normal;
+}

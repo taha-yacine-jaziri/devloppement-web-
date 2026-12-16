@@ -1,0 +1,17 @@
+h1{
+    font-family: Arial;
+    text-align: center;
+    text-decoration: solid 20px;
+   
+}
+
+p{
+    text-indent: 25px ;
+}
+
+#p1{
+    background-color: rgb(255, 234, 175);
+    border-left: solid orange ;
+    outline: dotted orange;
+    padding: 10px;
+}
