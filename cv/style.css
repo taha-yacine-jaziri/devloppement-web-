@@ -1,0 +1,125 @@
+/* Colour palette taken from the Word file */
+:root {
+  --navy: #0F2C4C;
+  --bg: #F5F7FA;
+  --text: #1E2630;
+  --muted: #525F70;
+  --light-blue: #CDE0F5;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #d9dde3;
+  font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  padding: 20px 0;
+}
+
+/* A4 sheet: two columns (sidebar + main) */
+.page {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 35% 65%;
+  background: var(--bg);
+  box-shadow: 0 4px 20px rgba(0,0,0,.2);
+}
+
+/* ---------- SIDEBAR ---------- */
+.sidebar {
+  background: var(--navy);
+  color: #fff;
+  padding: 30px 18px;
+  font-size: 11px;
+}
+
+.photo {
+  width: 120px;
+  height: 141px;
+  display: block;
+  margin: 0 auto 28px;
+  object-fit: cover;
+  border: 4px solid #fff;
+  border-radius: 14px;
+}
+
+.contact p { margin-bottom: 9px; display: flex; gap: 6px; }
+.birth { margin: 14px 0 26px; }
+
+.sidebar h2 {
+  font-size: 12.5px;
+  letter-spacing: .5px;
+  color: #fff;
+  padding-bottom: 5px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--light-blue); /* thin light line under titles */
+}
+
+.sidebar p.profil { line-height: 1.5; margin-bottom: 14px; }
+.sidebar section { margin-bottom: 26px; }
+
+.atouts li { list-style: none; margin-bottom: 9px; }
+.atouts li::before { content: "✓"; margin-right: 8px; }
+
+/* ---------- MAIN COLUMN ---------- */
+.main { padding: 38px 22px 30px 22px; font-size: 11px; }
+
+.name {
+  font-family: "Noto Serif", Cambria, Georgia, serif;
+  font-size: 25px;
+  color: #000;
+  padding-bottom: 6px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--light-blue);
+}
+
+.main h2 {
+  font-size: 12.5px;
+  color: var(--navy);
+  text-transform: uppercase;
+  padding-bottom: 4px;
+  margin-bottom: 10px;
+  border-bottom: 1.5px solid var(--navy);
+}
+.main h2.mixed { text-transform: none; }  /* "EXPÉRIENCES Professionnelles" keeps its case */
+.main h2 .ico { margin-right: 4px; }
+
+.main section { margin-bottom: 22px; }
+
+.bold { font-weight: 700; }
+.navy { color: var(--navy); }
+.muted { color: var(--muted); }
+.serif-text {
+  font-family: "Noto Serif", Cambria, Georgia, serif;
+  font-size: 11.5px;
+  line-height: 1.6;
+  margin-top: 12px;
+}
+
+.formation p { margin-bottom: 3px; }
+.formation .prev { margin-top: 12px; }
+
+/* Skills in 2 columns */
+.skills { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+.skills ul, .transv ul { list-style: none; }
+.skills li { color: var(--muted); margin-top: 7px; }
+.skills li::before, .transv li::before { content: "• "; }
+.transv ul { display: flex; gap: 14px; margin-top: 7px; color: var(--muted); }
+
+/* Experience row: title left, date right */
+.row { display: flex; justify-content: space-between; }
+
+/* Languages with progress bars */
+.lang { display: grid; grid-template-columns: 100px 1fr; align-items: center; margin-bottom: 18px; }
+.bar { height: 8px; width: 140px; background: #dfe5ec; }
+.bar span { display: block; height: 100%; background: var(--navy); }
+
+/* Print as a clean A4 PDF */
+@media print {
+  body { background: none; padding: 0; }
+  .page { box-shadow: none; margin: 0; }
+  @page { size: A4; margin: 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
