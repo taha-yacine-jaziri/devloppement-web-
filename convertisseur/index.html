@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Convertisseur</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Convertisseur</h1>
+
+    <label for="category">Catégorie</label>
+    <select id="category"></select>
+
+    <label for="value">Valeur à convertir</label>
+    <input id="value" type="text" inputmode="decimal" placeholder="Ex : 12,5" autocomplete="off">
+
+    <div class="units">
+      <div>
+        <label for="from">De</label>
+        <select id="from"></select>
+      </div>
+
+      <button id="swap" type="button" title="Inverser les unités">⇄</button>
+
+      <div>
+        <label for="to">Vers</label>
+        <select id="to"></select>
+      </div>
+    </div>
+
+    <p id="error" class="error" role="alert"></p>
+
+    <div class="result">
+      <span class="result-label">Résultat</span>
+      <strong id="result">—</strong>
+    </div>
+
+    <p id="note" class="note"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

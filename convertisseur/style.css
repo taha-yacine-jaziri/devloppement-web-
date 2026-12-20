@@ -1,0 +1,100 @@
+:root {
+  --navy: #0F2C4C;
+  --bg: #F5F7FA;
+  --accent: #2F6FB5;
+  --error: #C0392B;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  font-family: "Segoe UI", Calibri, Arial, sans-serif;
+  color: var(--navy);
+  padding: 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 460px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 8px 30px rgba(15, 44, 76, .15);
+}
+
+h1 { text-align: center; margin-bottom: 22px; }
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 14px 0 6px;
+}
+
+input, select {
+  width: 100%;
+  padding: 11px 12px;
+  font-size: 16px;
+  border: 1.5px solid #cfd8e3;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--navy);
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* Three columns: "De" | swap button | "Vers" */
+.units {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 10px;
+  align-items: end;
+}
+
+#swap {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  transition: transform .3s, background .2s;
+}
+#swap:hover { background: var(--accent); transform: rotate(180deg); }
+
+.error {
+  min-height: 20px;
+  margin-top: 12px;
+  color: var(--error);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.result {
+  margin-top: 8px;
+  padding: 16px;
+  background: var(--bg);
+  border-left: 5px solid var(--navy);
+  border-radius: 8px;
+}
+.result-label { display: block; font-size: 13px; opacity: .7; }
+.result strong { font-size: 24px; word-break: break-word; }
+
+.note { margin-top: 12px; font-size: 12px; opacity: .6; }
+
+/* Mobile: stack the units, rotate the swap button */
+@media (max-width: 420px) {
+  .units { grid-template-columns: 1fr; }
+  #swap { margin: 0 auto; transform: rotate(90deg); }
+  #swap:hover { transform: rotate(270deg); }
+}
