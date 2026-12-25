@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dar Zina – Restaurant Méditerranéen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- En-tête & Navigation -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="#accueil" class="logo">Dar <span>Zina</span></a>
+
+      <button
+        type="button"
+        id="hamburger-btn"
+        class="hamburger"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#carte">Carte</a>
+        <a href="#apropos">À propos</a>
+        <a href="#reservation" class="nav-cta">Réserver</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section Accueil / Hero -->
+    <section id="accueil" class="hero">
+      <div class="hero-content">
+        <p class="hero-badge">Cuisine Méditerranéenne • Tunis & Monastir</p>
+        <h1>Saveurs authentiques, ambiance chaleureuse.</h1>
+        <p class="hero-text">
+          Des produits frais du marché, des recettes revisitées et une terrasse ensoleillée
+          pour partager un moment inoubliable.
+        </p>
+        <div class="hero-actions">
+          <a href="#carte" class="btn btn-primary">Voir la carte</a>
+          <a href="#reservation" class="btn btn-secondary">Réserver une table</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Carte des plats -->
+    <section id="carte" class="section">
+      <div class="section-header">
+        <h2>Notre Carte</h2>
+        <p>Des plats préparés chaque jour avec des ingrédients locaux.</p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="dish-card">
+          <div class="dish-img dish-1" aria-hidden="true">🥗</div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Salade Méchouia Royale</h3>
+              <span class="price">16 DT</span>
+            </div>
+            <p>Poivrons et tomates grillés au feu de bois, thon, œuf mollet, câpres et huile d'olive extra vierge.</p>
+            <span class="tag tag-green">Entrée</span>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <div class="dish-img dish-2" aria-hidden="true">🍤</div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Brik aux Crevettes</h3>
+              <span class="price">14 DT</span>
+            </div>
+            <p>Feuille de malsouka croustillante garnie de crevettes sautées, persil frais et citron.</p>
+            <span class="tag tag-gold">Entrée</span>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <div class="dish-img dish-3" aria-hidden="true">🍝</div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Pâtes aux Fruits de Mer</h3>
+              <span class="price">32 DT</span>
+            </div>
+            <p>Linguine al dente, calamars, moules, crevettes royales et sauce tomate légèrement relevée.</p>
+            <span class="tag tag-coral">Plat signature</span>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <div class="dish-img dish-4" aria-hidden="true">🐟</div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Dorade Grillée</h3>
+              <span class="price">36 DT</span>
+            </div>
+            <p>Dorade fraîche grillée aux herbes de Provence, servie avec légumes rôtis et riz safrané.</p>
+            <span class="tag tag-blue">Poisson</span>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <div class="dish-img dish-5" aria-hidden="true">🥩</div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Filet de Bœuf Poivré</h3>
+              <span class="price">42 DT</span>
+            </div>
+            <p>Viande tendre saisie à la perfection, sauce au poivre vert et purée maison à l'ail confit.</p>
+            <span class="tag tag-coral">Plat</span>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <div class="dish-img dish-6" aria-hidden="true">🍰</div>
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3>Tiramisu à la Pistache</h3>
+              <span class="price">15 DT</span>
+            </div>
+            <p>Crème mascarpone légère, biscuits imbibés au café et éclats de pistache torréfiée.</p>
+            <span class="tag tag-gold">Dessert</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="apropos" class="section about-section">
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>À propos de Dar Zina</h2>
+          <p>
+            Né de la passion pour la cuisine méditerranéenne et l'art de recevoir,
+            <strong>Dar Zina</strong> réunit la richesse des recettes familiales et une touche moderne.
+          </p>
+          <p>
+            Notre chef sélectionne chaque matin les meilleurs produits de la mer et du terroir
+            pour vous offrir une expérience conviviale, dans un cadre épuré et lumineux.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-box">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Produits frais</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">4.9/5</span>
+            <span class="stat-label">Avis clients</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">7j/7</span>
+            <span class="stat-label">Service continu</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Réservation / Contact -->
+    <section id="reservation" class="section">
+      <div class="section-header">
+        <h2>Réserver une table</h2>
+        <p>Remplissez le formulaire ci-dessous, nous vous confirmons immédiatement.</p>
+      </div>
+
+      <form id="reservation-form" class="reservation-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guest-name">Nom complet</label>
+            <input type="text" id="guest-name" name="guest-name" placeholder="Ex. Amira Ben Ali">
+          </div>
+
+          <div class="form-group">
+            <label for="guest-date">Date de réservation</label>
+            <input type="date" id="guest-date" name="guest-date">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guest-count">Nombre de personnes</label>
+            <input type="number" id="guest-count" name="guest-count" min="1" max="15" placeholder="Ex. 4">
+          </div>
+
+          <div class="form-group">
+            <label for="guest-phone">Téléphone (optionnel)</label>
+            <input type="tel" id="guest-phone" name="guest-phone" placeholder="Ex. 22 123 456">
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-submit">Confirmer la réservation</button>
+        <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Dar Zina</h3>
+        <p>Cuisine méditerranéenne &amp; produits du terroir.</p>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <p>Lun – Dim : 11h30 – 23h30</p>
+      </div>
+      <div>
+        <h4>Coordonnées</h4>
+        <p>Avenue de la Corniche, La Manouba</p>
+        <p>Tél : +216 71 000 123</p>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 Dar Zina – TP Programmation Web, ESEN La Manouba</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
