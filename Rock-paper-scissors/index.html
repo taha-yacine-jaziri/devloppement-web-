@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROCK - PAPER - SCISSORS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Pierre • Feuille • Ciseaux</h1>
+    <p class="subtitle">Premier à 5 points remporte la partie !</p>
+  </header>
+
+  <main class="container">
+    <!-- Tableau des scores -->
+    <section class="scoreboard" aria-label="Tableau des scores">
+      <div class="score-card">
+        <span class="score-label">Joueur</span>
+        <span id="player-score" class="score-value">0</span>
+      </div>
+      <div class="score-separator">-</div>
+      <div class="score-card">
+        <span class="score-label">Ordinateur</span>
+        <span id="computer-score" class="score-value">0</span>
+      </div>
+    </section>
+
+    <!-- Zone de résultat de la manche -->
+    <section class="result-area" aria-live="polite">
+      <div class="choices-display">
+        <div class="choice-box">
+          <span class="choice-title">Vous</span>
+          <span id="player-choice-display" class="choice-icon">?</span>
+        </div>
+        <span class="vs-text">VS</span>
+        <div class="choice-box">
+          <span class="choice-title">Ordi</span>
+          <span id="computer-choice-display" class="choice-icon">?</span>
+        </div>
+      </div>
+      <p id="result-message" class="result-message">Choisissez votre coup pour commencer !</p>
+    </section>
+
+    <!-- Boutons de choix -->
+    <section class="controls" aria-label="Choix du coup">
+      <button type="button" class="choice-btn" data-choice="pierre" aria-label="Choisir Pierre">
+        <span class="btn-emoji" aria-hidden="true">✊</span>
+        <span>Pierre</span>
+      </button>
+      <button type="button" class="choice-btn" data-choice="feuille" aria-label="Choisir Feuille">
+        <span class="btn-emoji" aria-hidden="true">✋</span>
+        <span>Feuille</span>
+      </button>
+      <button type="button" class="choice-btn" data-choice="ciseaux" aria-label="Choisir Ciseaux">
+        <span class="btn-emoji" aria-hidden="true">✌️</span>
+        <span>Ciseaux</span>
+      </button>
+    </section>
+
+    <!-- Bouton Rejouer / Réinitialiser -->
+    <div class="actions">
+      <button type="button" id="reset-btn" class="reset-btn">Rejouer / Réinitialiser</button>
+    </div>
+
+    <!-- Historique des manches (Bonus) -->
+    <section class="history-section" aria-label="Historique des manches">
+      <h2>Historique des manches</h2>
+      <ul id="history-list" class="history-list">
+        <li class="history-empty">Aucune manche jouée pour le moment.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>TP Programmation Web – ESEN La Manouba (2026-2027)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
